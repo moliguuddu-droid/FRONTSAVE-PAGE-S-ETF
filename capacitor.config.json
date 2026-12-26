@@ -1,0 +1,8 @@
+{
+  "appId": "com.nisha.frontsave",
+  "appName": "NISHA FRONTSAVE PAGE S AND ETF",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
